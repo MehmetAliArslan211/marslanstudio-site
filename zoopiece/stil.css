@@ -1,0 +1,22 @@
+@font-face{font-family:Baloo;font-weight:600;src:url(/zoopiece/baloo-600.ttf);font-display:swap}
+@font-face{font-family:Baloo;font-weight:800;src:url(/zoopiece/baloo-800.ttf);font-display:swap}
+*{box-sizing:border-box;min-width:0}
+:root{color-scheme:dark;--ceviz:#3a2013;--krem:#fff0d6;--altin:#ffd078}
+body{margin:0;background:var(--ceviz) url(/zoopiece/masa.jpg) center top/1200px;color:var(--krem);font:600 17px/1.6 Baloo,system-ui,sans-serif}
+a{color:var(--altin);text-underline-offset:3px}a:focus-visible{outline:3px solid var(--altin);outline-offset:3px;border-radius:4px}
+header,main,footer{max-width:1120px;margin:auto;padding:0 max(5vw,18px)}
+header,footer{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between;align-items:center;padding-block:20px}
+header a,footer a{display:inline-flex;align-items:center;min-height:44px}
+header a:first-child{font-weight:800;font-size:22px;color:var(--krem);text-decoration:none}
+h1,h2{font-weight:800;line-height:1.1;margin:0}h1{font-size:clamp(38px,6vw,60px);color:var(--altin)}h2{font-size:26px}
+img{max-width:100%;height:auto;display:block}
+.acilis{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,5vw,72px);align-items:center;padding-block:clamp(16px,4vw,48px)}
+.acilis p{max-width:34em;font-size:19px}.simge{width:104px;border-radius:24px;margin-bottom:18px}
+.durum{display:inline-block;background:var(--altin);color:#33190b;border-radius:14px;padding:10px 18px;font-weight:800}
+.ekran{border:10px solid #d9a566;border-radius:24px;box-shadow:0 16px 32px #0008;width:100%;max-width:340px;margin:auto}
+.ozellik{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;padding-block:clamp(20px,4vw,48px)}
+.ozellik h2{color:var(--altin);margin-bottom:6px}.ozellik p{margin:0}
+.iki{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;padding-block:24px}
+.metin{max-width:760px}.metin h1{font-size:clamp(30px,5vw,42px);margin-top:16px}.metin h2{font-size:21px;margin-top:28px;color:var(--altin)}
+.metin section+section{border-top:2px solid #d9a56688;margin-top:44px;padding-top:20px}
+@media(max-width:760px){.acilis,.ozellik{grid-template-columns:1fr}.ekran{max-width:270px}.iki{gap:14px}}
